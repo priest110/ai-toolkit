@@ -1,0 +1,12 @@
+{
+  "name": "priest110",
+  "description": "Personal Claude Code plugins",
+  "owner": { "name": "priest110" },
+  "plugins": [
+    {
+      "name": "ai-toolkit",
+      "source": "./",
+      "description": "Skills for everyday development work"
+    }
+  ]
+}

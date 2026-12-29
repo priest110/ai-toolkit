@@ -19,3 +19,4 @@ claude plugin update ai-toolkit@priest110
 ## Skills
 
 - `/ai-toolkit:create-pr`: PR title format and rules for the description.
+- `/ai-toolkit:handoff`: writes or resumes from a handoff file for a fresh session.

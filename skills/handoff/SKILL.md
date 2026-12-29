@@ -1,6 +1,6 @@
 ---
 name: handoff
-description: Use when the user asks for a handoff or checkpoint, wants to continue the work in a new session, another worktree or another repo, or points you at a handoff file. Not for /compact, finishing or merging a branch, or a plan to execute via a GitHub issue.
+description: Use when the user asks for a handoff or checkpoint, wants to continue the work in a new session, another worktree or another repo, or points you at a handoff file, or when context is getting long and the work must continue elsewhere. Not for /compact, finishing or merging a branch, or a plan to execute via a GitHub issue.
 ---
 
 A handoff file lets a fresh session continue the work. It is notes from the previous session, not a source of authority.
